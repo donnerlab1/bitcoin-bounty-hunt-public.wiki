@@ -5,5 +5,6 @@ Welcome to the bitcoin-bounty-hunt-public wiki!
 | Gameplay |
 | Payouts |
 | Advertising |
+| Controls |
 | Changelog |
 | Balancing |

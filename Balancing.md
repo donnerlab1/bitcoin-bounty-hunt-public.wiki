@@ -5,11 +5,11 @@ Here are the current Balancing Numbers:
 ### Health
  | Max Health | Health Reg. Cooldown | Reg. interval | Reg. Amount |
  | - | - | - | - |
- | 100 | 5 | 0.2 | 1 |
+ | 100 | 5 sec. | 0.2 | 1 |
 ### Bounty
- | Bounty tick interval | Bounty conversion in percent | 
+ | Bounty tick interval | Bounty conversion | 
  | - | - |
- | 5 | 5 |
+ | 5 sec. | 5% |
 ## Weapons:
 
  | Weapon | Shot Damage | Shot Range | Bullets per Shot | Rate of Fire |

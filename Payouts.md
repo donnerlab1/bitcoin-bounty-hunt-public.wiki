@@ -3,7 +3,11 @@
 ## Beginner wallets 
 DISCLAIMER: Theses wallets are not vetted by us, but are considered beginner friendly. With these wallets you are able to immediatly receive your funds.
 
-## Services to spens sats on
+- blue wallet ([app store](https://apps.apple.com/us/app/bluewallet-bitcoin-wallet/id1376878040), [google play](https://play.google.com/store/apps/details?id=io.bluewallet.bluewallet&hl=en))
+- wallet of satoshi ([app store](https://apps.apple.com/us/app/wallet-of-satoshi/id1438599608), [google play](https://play.google.com/store/apps/details?id=com.livingroomofsatoshi.wallet&hl=en))
+- bottle pay ([website](https://about.bottle.li/), [google play](https://chrome.google.com/webstore/detail/bottle-pay/jadhemmpfahnnnlekbggdpmhmlmoldje?hl=en))
+
+## Services to spend sats on
 
 - [satoshis place](https://satoshis.place/)
   - buy pixels for sats (starting with 1 sat)

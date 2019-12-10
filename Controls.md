@@ -16,7 +16,7 @@ These are the main inputs:
  | Jump| Space | Jump |
  | TabMenu | Tab | Opens Scoreboard |
  | Chat| T | Opens Chat |
- | Teleport | F | Teleports a short distance forward |
+ | Teleport | F | Teleports a short distance forward(useful for climbing buildings) |
 
 
  

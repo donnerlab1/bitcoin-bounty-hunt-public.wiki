@@ -18,5 +18,5 @@ These are the main inputs:
  | Chat| T | Opens Chat |
  | Teleport | F | Teleports a short distance forward(useful for climbing buildings) |
 
-
+![](https://docs.unity3d.com/uploads/Main/Input-GameLauncher.jpg)
  

@@ -8,6 +8,8 @@ Features:
 
 - added lightning payouts and debug menu to the main menu
     - this allows you to pay out your earnings (see wiki for more information)
+- added first twitch integration
+  - in the twitch settings submenu you can configure your twitch channel. viewers can request invoices with !bounty 'amount'
 - added the ability to change keybindings
     - on startup you can change the keybindings to your likings (see wiki for more information)
 - removed ads on bounty cubes

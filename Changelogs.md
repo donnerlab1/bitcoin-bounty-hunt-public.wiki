@@ -2,7 +2,7 @@
 
 ## Changelog 0.1.1 (Playtest 10/12/2020):
 
-We are currently working on bigger Improvements in Bitcoin Bounty Hunt which will take some more time until they are ready to be shown public.
+We are currently working on bigger Improvements in Bitcoin Bounty Hunt which will take some more time until they are ready to be shown public. This week we focused on smaller changes
 
 Features:
 

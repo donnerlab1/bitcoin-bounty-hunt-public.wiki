@@ -26,7 +26,7 @@ DISCLAIMER: Theses wallets are not vetted by us, but are considered beginner fri
 
 
 
-## Common Erros
+## Common Errors
  - unable to find a path to destination
     - this can have plenty of causes:
       - You're trying to pay a node with no inbound liquidity (see recommended wallets)

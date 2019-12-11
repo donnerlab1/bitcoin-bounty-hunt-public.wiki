@@ -18,6 +18,8 @@ DISCLAIMER: Theses wallets are not vetted by us, but are considered beginner fri
 - [bitrefill](https://www.bitrefill.com/buy)
   - buy gift cards and phone refills with sats
   - cheapest option is [reddit gold / silver](https://www.bitrefill.com/buy/reddit-gold/?hl=en)
+- [cryptocloaks](https://thecryptocloak.com/shop/)
+  - buy 3d printed bitcoin tools
 - [bc.game](https://bc.game/home)
   - gambling site
 - [yalls.org](https://yalls.org/)
